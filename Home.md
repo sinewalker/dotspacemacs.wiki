@@ -5,7 +5,7 @@
 
 Whenever a new release of Spacemacs is [announced](http://spacemacs.org/news/news01.html) (and I notice it), I intend to merge from *develop* back into *master*, and then tag my master branch with the same version as Spacemacs.
 
-Ideally I would like to use the *master* branch for my day-to-day Spacemacs, it should be the most stable. If there is some new feature that will work with *master*, then merge/copy that change in using
+Ideally I would like to use the *master* branch for my day-to-day Spacemacs, it should be the most stable. If there is some new feature that will work with *master*, then merge/copy that change in using (from the *master* branch):
 
 ```
 git checkout develop some/file/path
