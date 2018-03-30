@@ -13,7 +13,7 @@ git checkout develop some/file/path
 
 and then commit the change to *master*. IMPORTANT: **don't merge the *develop branch* to *master*, unless *master* is being updated for a new Spacemacs release**. Otherwise other, breaking changes in develop will be merged as well.  Just copy individual files like above.
 
-Practically though, sometimes this can't happen, because Spacemacs has more than a year now with work taking place on its *develop* branch, progressing from 0.200.x to 0.300.x but without an update in master except for bug fixes.
+Practically though, sometimes this can't happen, because Spacemacs has gone for more than a year now with work taking place on its *develop* branch, progressing from 0.200.x to 0.300.x, but without an update in *master* except for bug fixes.
 
 # Tags
 
